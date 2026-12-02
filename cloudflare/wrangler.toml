@@ -1,0 +1,11 @@
+name = "hindi-video-clipper-ai"
+main = "worker.ts"
+compatibility_date = "2025-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[ai]
+binding = "AI"
+
+[vars]
+TRANSCRIBE_MODEL = "@cf/openai/whisper-large-v3-turbo"
+CLIP_MODEL = "@cf/meta/llama-3.1-8b-instruct"

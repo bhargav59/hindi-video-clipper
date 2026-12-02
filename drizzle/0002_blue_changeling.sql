@@ -1,0 +1,1 @@
+ALTER TABLE `transcriptions` ADD CONSTRAINT `transcriptions_videoId_unique` UNIQUE(`videoId`);
